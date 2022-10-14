@@ -12,11 +12,11 @@ The computer will turn off as soon as this key combination is pressed.
 
 ## **2. Reset NVRAM**
 
+With the computer turned off, press the power button and immediatly hold down the option + command + p + r keys at the same time. Keep holding them until you have heard the startup chime three times.
+
 ```bash
 Option + Command + p + r
 ```
-
-Until you hear the startup chime three times.
 
 ## **3. Disable SIP**
 
