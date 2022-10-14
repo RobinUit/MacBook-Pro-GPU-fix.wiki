@@ -86,7 +86,7 @@ Reboot the computer by typing the following command and pressing enter:
 reboot
 ```
 
-## **5. Remove GPU kext file**
+## **5. Move GPU kext file**
 
 ### 5.1 Boot into Single User-mode
 
@@ -112,7 +112,7 @@ Type the following command and press enter:
 mkdir -p /System/Library/Extensions-off
 ```
 
-### 5.4 Move kext file
+### 5.4 Move kext file to the kext-backup directory
 
 Type the following command and press enter:
 
