@@ -15,7 +15,7 @@ The computer will turn off as soon as this key combination is pressed.
 With the computer off, press the power button and immediately hold down the option + command + p + r keys at the same time. Keep holding them until you have heard the startup chime three times.
 
 ```bash
-Option + Command + p + r
+Option + Command + r + p
 ```
 
 ## **3. Disable SIP**
