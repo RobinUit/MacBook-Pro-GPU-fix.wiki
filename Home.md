@@ -12,7 +12,7 @@ The computer will turn off as soon as this key combination is pressed.
 
 ## **2. Reset NVRAM**
 
-With the computer turned off, press the power button and immediatly hold down the option + command + p + r keys at the same time. Keep holding them until you have heard the startup chime three times.
+With the computer off, press the power button and immediately hold down the option + command + p + r keys at the same time. Keep holding them until you have heard the startup chime three times.
 
 ```bash
 Option + Command + p + r
@@ -24,7 +24,7 @@ Option + Command + p + r
 
 ### 3.1 Boot into Recovery Mode
 
-With the computer off, press the power button and immediatly hold down the Command + r keys at the same time. Keep holding them until you see a spinning globe or Apple logo.
+With the computer off, press the power button and immediately hold down the Command + r keys at the same time. Keep holding them until you see a spinning globe or Apple logo.
 
 ```bash
 Command + r
@@ -62,9 +62,9 @@ reboot
 
 ## **4. Disable Discrete GPU**
 
-### 4.1 Start into Single User Mode
+### 4.1 Start into Single User-mode
 
-With the computer off, press the power button and immediatly hold down the Command + s key at the same time. Keep holding them until you see white text on a black background.
+With the computer off, press the power button and immediately hold down the Command + s key at the same time. Keep holding them until you see white text on a black background.
 
 ```bash
 Command + s
@@ -90,7 +90,7 @@ reboot
 
 ### 5.1 Boot into Single User-mode
 
-With the computer off, press the power button and immediatly hold down the Command + s key at the same time. Keep holding them until you see white text on a black background.
+With the computer off, press the power button and immediately hold down the Command + s key at the same time. Keep holding them until you see white text on a black background.
 
 ```bash
 Command + s
